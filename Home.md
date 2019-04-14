@@ -46,28 +46,32 @@ El código fuente del proyecto se ha organizado de la siguiente manera:
 
         data/        # carpeta que contiene cada uno de los conjuntos de datos obtenidos 
 
-        log/         # carpeta que contiene ficheros de log de la ejecución de los distintos ‘spiders’ de nuestro         
-                       proyecto, para obtener los conjuntos datos anteriores
+        log/         # carpeta que contiene ficheros de log de la ejecución de los distintos 
+                       ‘spiders’ de nuestro proyecto, para obtener los conjuntos datos anteriores
 
         webscraping/         # carpeta que contiene el código fuente de nuestro proyecto Scrapy
             __init__.py
 
-            items.py         # definición de clases de items volcados al conjunto de datos extraído por cada spider.
+            items.py         # definición de clases de items volcados al conjunto de datos 
+                               extraído por cada spider.
 
-            middlewares.py   # fichero de definición de middlewares. En nuestro caso, se ha habilitado un middleware 
-                               para tratar el fichero ‘robots.txt’. Sin embargo, eso ya se realiza por el propio 
-                               framework a través de su middleware: RobotsTxtMiddleware. Activo mediante la variable 
+            middlewares.py   # fichero de definición de middlewares. En nuestro caso, se ha 
+                               habilitado un middleware para tratar el fichero ‘robots.txt’. 
+                               Sin embargo, eso ya se realiza por el propio framework a través 
+                               de su middleware: RobotsTxtMiddleware. Activo mediante la variable 
                                de configuración: ROBOTSTXT_OBEY
 
-            pipelines.py     # fichero de definición de pipelines. Se utilizan para tratar los datos volcados a los 
-                               conjuntos de datos antes de ser escritos en los ficheros de salida. En nuestro caso 
-                               se han utilizado para realizar una limpieza de datos vacíos.
+            pipelines.py     # fichero de definición de pipelines. Se utilizan para tratar los 
+                               datos volcados a los conjuntos de datos antes de ser escritos en 
+                               los ficheros de salida. En nuestro caso se han utilizado para 
+                               realizar una limpieza de datos vacíos.
 
-            settings.py      # fichero de definición del proyecto. Se definen algunas variables de configuración que 
-                               pueden cambian la forma de comportarse de nuestros spiders.
+            settings.py      # fichero de definición del proyecto. Se definen algunas variables 
+                               de configuración que pueden cambian la forma de comportarse de 
+                               nuestros spiders.
 
-            spiders/         # carpeta que contiene el código principal de nuestros spiders. Estos definen el proceso 
-                               de exploración de las páginas web rastreadas.
+            spiders/         # carpeta que contiene el código principal de nuestros spiders. Estos 
+                               definen el proceso de exploración de las páginas web rastreadas.
                 __init__.py
 
                 clima2.py      # spider para el rastreo de datos de la página web ‘www.tutiempo.net’
@@ -82,8 +86,8 @@ Para ejecutar cada uno de los spiders definidos en este proyecto Scrapy, primero
         Spiders disponibles:
 
             datosclima    # Rastrea página datosclima.es para extraer datos meteorológicos nacionales
-            estaciones    # Rastrea página datosclima.es para extraer datos de localización de las estaciones de 
-                            observación meteorológicas.
+            estaciones    # Rastrea página datosclima.es para extraer datos de localización de las 
+                            estaciones de observación meteorológicas.
             clima2        # Rastrea página www.tutiempo.net para extraer datos meteorológicos mundiales
 
         Opciones:
@@ -101,7 +105,8 @@ Para ejecutar cada uno de los spiders definidos en este proyecto Scrapy, primero
             --profile=FILE          escribe estadísticas python cProfile
             --pidfile=FILE          escribe identificador del proceso
             --set=NAME=VALUE, -s NAME=VALUE
-                                    establece o sobreescribe parámetros de configuración (puede repetirse)
+                                    establece o sobreescribe parámetros de configuración 
+                                    (puede repetirse)
             --pdb                   permite realizar depuración en caso de fallo
 
 Así, por ejemplo, para extraer los datos meteorológicos nacionales puede ejecutarse: 
