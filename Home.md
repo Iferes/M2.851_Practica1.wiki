@@ -44,6 +44,8 @@ El código fuente del proyecto se ha organizado de la siguiente manera:
 
         scrapy.cfg   # fichero de despliegue de nuestro proyecto Scrapy
 
+        docs/        # carpeta que contiene la memoria del proyecto PRAC1_Webscrapping.pdf
+
         data/        # carpeta que contiene cada uno de los conjuntos de datos obtenidos 
 
         log/         # carpeta que contiene ficheros de log de la ejecución de los distintos 
